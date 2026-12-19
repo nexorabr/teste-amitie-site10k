@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Amitié Boulangerie | Padaria e confeitaria em Americana</title>
+<meta name="description" content="Pães de casca crocante, café da manhã, doces e pizza de forno na Rua São Salvador, 965, em Americana. Peça pelo WhatsApp.">
+<meta name="theme-color" content="#1e1524">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231e1524'/%3E%3Cpath d='M16 27V9M16 22c-6 0-8-4-8-7 5 0 8 3 8 7Zm0 0c6 0 8-4 8-7-5 0-8 3-8 7Zm0-9c-3-2-3-6 0-9 3 3 3 7 0 9Z' fill='none' stroke='%23eda57c' stroke-width='2'/%3E%3C/svg%3E">
+<!-- DEPLOY STEP: og:image e og:url absolutas entram na publicação -->
+<meta property="og:title" content="Amitié Boulangerie"><meta property="og:description" content="Padaria e confeitaria em Americana. Peça pelo WhatsApp.">
+<script>
+/* um lugar só decide o modo do hero: quadros (celular em pé), video (telas largas) ou parado (movimento reduzido, celular deitado) */
+function modoHero(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||matchMedia('(orientation: landscape) and (max-height: 560px)').matches)return'';
+  return matchMedia('(max-aspect-ratio: 4/5)').matches?'quadros':'video'}
+document.documentElement.className='js '+(modoHero()?'scrub '+modoHero():'');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Vollkorn:ital,wght@0,800;1,700&display=swap">
+<style>
+:root{--noite:#1e1524;--noite2:#2c2036;--parede:#e9a47c;--parede2:#f0b591;--papel:#d3a97c;--massa:#fbeadb;--massa2:#dcc3b6;--tinta:#25172f;--tinta2:#4a2d3a;
+--framboesa:#ab1431;--framboesa2:#c41b3c;--sai:cubic-bezier(.2,.8,.25,1);--vai:cubic-bezier(.6,0,.2,1);
+--sombra:0 1px 2px rgba(20,10,22,.8),0 3px 14px rgba(20,10,22,.6),0 10px 44px rgba(20,10,22,.6);--m:clamp(20px,6vw,104px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:hidden;overflow-x:clip}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--noite);color:var(--tinta);font:400 18px/1.5 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Vollkorn,Georgia,serif;font-weight:800;line-height:.98;letter-spacing:-.022em;text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--framboesa2);outline-offset:4px;border-radius:6px}
+.pular{position:absolute;left:12px;top:-80px;background:var(--massa);padding:12px 18px;z-index:50;border-radius:8px}.pular:focus{top:12px}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:14px 28px;border-radius:14px;background:var(--framboesa);color:#fff6ee;font-weight:600;font-size:18px;line-height:1.2;text-decoration:none;text-shadow:none;transition:background .3s var(--sai),transform .3s var(--sai)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn:active{transform:scale(.97)}
+@media(hover:hover){.btn:hover{background:var(--framboesa2);transform:translateY(-2px)}}
+
+/* topo */
+.topo{position:absolute;z-index:5;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:max(18px,env(safe-area-inset-top)) var(--m) 0;color:var(--massa)}
+.marca{white-space:nowrap;font:italic 700 clamp(22px,6vw,27px)/1 Vollkorn,Georgia,serif;text-decoration:none;letter-spacing:-.01em;text-shadow:var(--sombra)}
+.topo .zap{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:12px;background:rgba(30,21,36,.62);border:1px solid rgba(251,234,219,.28);text-decoration:none;font-weight:600;font-size:16px;transition:background .3s var(--sai)}
+@media(hover:hover){.topo .zap:hover{background:var(--framboesa)}}
+
+/* hero: sem JS ou com movimento reduzido são três painéis parados e completos */
+.hero{position:relative;color:var(--massa);background:var(--noite)}
+.poster,.filme{display:none}
+.band{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;padding:0 var(--m) clamp(40px,8svh,76px)}
+.still img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.txt{position:relative;z-index:1;width:min(100%,560px);text-shadow:var(--sombra)}
+.txt h1,.txt h2{font-size:clamp(45px,13vw,62px)}
+.txt p{margin-top:14px;font-size:19px;line-height:1.42;max-width:31ch}
+.txt .btn{margin-top:22px}
+.band::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top,rgba(30,21,36,.94) 6%,rgba(30,21,36,.72) 34%,rgba(30,21,36,0) 62%)}
+.band.b3 h2{font-size:clamp(37px,10.8vw,58px)}
+.band.b3::before{background:linear-gradient(to top,rgba(30,21,36,.95) 10%,rgba(30,21,36,.87) 35%,rgba(30,21,36,.74) 43%,rgba(30,21,36,0) 68%)}
+.band .still{z-index:-1}.band{isolation:isolate}
+.cue{display:none}
+
+.scrub .hero{height:460vh;height:460lvh}
+.scrub .palco{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden}
+.scrub .poster{display:block}
+.scrub .poster img,.scrub .filme{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.quadros canvas.filme,.video video.filme{display:block;opacity:0;transform:translateZ(0);transition:opacity .5s var(--sai)}
+.scrub .filme.pronto{opacity:1}
+.scrub .still{display:none}.scrub.semfilme .still{display:block}
+.scrub .band{position:absolute;inset:0 0 auto;height:100vh;height:100svh;min-height:0;visibility:hidden}
+.scrub .band:first-of-type{visibility:visible}
+.scrub .cue{display:block;position:absolute;z-index:2;left:50%;top:calc(100vh - 34px);top:calc(100svh - 34px);width:22px;margin-left:-11px;transition:opacity .4s var(--sai)}
+.cue path{animation:desce 2.6s var(--vai) infinite -1.2s}
+@keyframes desce{0%,100%{transform:translateY(-3px);opacity:.5}50%{transform:translateY(4px);opacity:1}}
+
+/* entradas comandadas por --k (0 a 1, reversível) */
+.scrub .w{display:inline-block;--kc:clamp(0,(var(--k,1) - var(--th,0))*2.4,1);opacity:var(--kc)}
+.scrub .b1 .w{transform:translateX(calc((1 - var(--kc))*18px))}             /* a luz vem da janela, à direita */
+.scrub .b2 h2{transform-origin:100% 60%;transform:scale(calc(.84 + .16*clamp(0,var(--k,1)*1.3,1)))} /* a câmera chegando na mesa */
+.scrub .b3 .w{transform:translateY(calc((1 - var(--kc))*26px))}
+.scrub .txt p{opacity:clamp(0,(var(--k,1) - .45)*2.6,1)}
+.scrub .txt .btn{opacity:clamp(0,(var(--k,1) - .6)*3,1)}
+
+@media(min-width:900px) and (min-aspect-ratio:4/5){
+ .band{align-items:center;padding-bottom:0}
+ .still img,.scrub .poster img,.scrub .filme{object-position:50% 50%}
+ .txt{width:min(38vw,600px)}.txt h1,.txt h2{font-size:clamp(56px,6.5vw,112px)}.txt p{font-size:22px;margin-top:22px}.txt .btn{margin-top:32px}
+ .band::before{background:radial-gradient(ellipse 58% 96% at 8% 52%,rgba(30,21,36,.82) 0%,rgba(30,21,36,.62) 48%,rgba(30,21,36,0) 100%)}
+ .b2{justify-content:flex-end}.b2 .txt{width:min(30.5vw,520px)}.band.b3 h2{font-size:clamp(56px,6.5vw,112px)}.band.b3::before{background:radial-gradient(ellipse 58% 96% at 8% 52%,rgba(30,21,36,.82) 0%,rgba(30,21,36,.62) 48%,rgba(30,21,36,0) 100%)}
+ .b2::before{background:radial-gradient(ellipse 50% 100% at 92% 52%,rgba(30,21,36,.86) 0%,rgba(30,21,36,.8) 58%,rgba(30,21,36,0) 100%)}
+ .scrub .hero{height:500vh}
+}
+
+/* a parede da casa: cor, luz da janela que anda e ramos que se desenham */
+.parede{position:relative;background:var(--parede);isolation:isolate;overflow:hidden;overflow:clip}
+.luz{position:absolute;inset:-10% -30%;z-index:-1;pointer-events:none;opacity:.5;
+ background:repeating-linear-gradient(112deg,transparent 0 13vw,rgba(255,222,186,.55) 17vw 27vw,transparent 31vw 34vw,rgba(255,222,186,.4) 37vw 46vw,transparent 50vw 92vw);animation:sol 80s linear infinite alternate -30s}
+@keyframes sol{from{transform:translateX(-14%)}to{transform:translateX(14%)}}
+.ramo{position:absolute;z-index:-1;pointer-events:none;fill:none;stroke:var(--tinta);stroke-width:1.7;stroke-linejoin:round;opacity:.62;overflow:visible}
+.ramo path,symbol path{stroke-dasharray:1 1.02;stroke-dashoffset:clamp(0,1 - (var(--d,1) - var(--s,0))*3.4,1)}
+
+/* pedido */
+.pedido{padding:clamp(76px,11vw,150px) var(--m) clamp(84px,11vw,150px)}
+.pedido .ramo{right:-50px;top:-70px;width:clamp(170px,24vw,360px)}
+.pedido header{max-width:760px}
+.pedido h2{font-size:clamp(46px,8vw,108px);padding-right:.6em}
+.pedido header p{margin-top:18px;font-size:20px;max-width:30ch}
+.mesa{display:grid;gap:56px;margin-top:40px}
+.itens{border:0;padding:0;min-width:0}
+.item+.item{margin-top:6px}
+.item{position:relative;display:grid;grid-template-columns:84px 1fr 34px;gap:18px;align-items:center;padding:12px;margin-left:-12px;margin-right:-12px;border-radius:20px;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .45s var(--sai),color .45s var(--sai)}
+.item input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.item .ft{width:84px;height:84px;border-radius:12px;overflow:hidden}
+.item .ft img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--sai)}
+.item b{display:block;font:800 clamp(29px,3.6vw,50px)/1 Vollkorn,Georgia,serif;letter-spacing:-.02em}
+.item small{display:block;margin-top:5px;font-size:16px;line-height:1.35;color:var(--tinta2);transition:color .45s var(--sai)}
+.tic{width:34px;height:34px;border-radius:50%;border:2px solid var(--tinta);display:grid;place-items:center;transition:background .35s var(--sai),border-color .35s var(--sai)}
+.tic svg{width:18px;height:18px;stroke:var(--tinta);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.tic .ok{stroke-dasharray:24;stroke-dashoffset:24;transition:stroke-dashoffset .4s var(--sai)}.tic svg{grid-area:1/1}.tic .mais{transition:opacity .25s}
+.item:has(:checked){background:var(--noite);color:var(--massa)}
+.item:has(:checked) small{color:var(--massa2)}
+.item:has(:checked) .ft img{transform:scale(1.12)}
+.item:has(:checked) .tic{background:var(--framboesa);border-color:var(--framboesa)}
+.item:has(:checked) .mais{opacity:0}
+.item:has(:checked) .ok{stroke:#fff6ee;stroke-dashoffset:0}
+.item:has(:focus-visible){outline:3px solid var(--framboesa);outline-offset:2px}
+@media(hover:hover){.item:hover{background:rgba(37,23,47,.09)}.item:has(:checked):hover{background:var(--noite2)}}
+.saco{position:relative;width:min(100%,430px);margin:0 auto;padding-top:142px}
+.cartas{position:absolute;inset:0 6% auto;height:196px}
+.carta{position:absolute;bottom:0;width:34%;aspect-ratio:3/4;border-radius:10px;overflow:hidden;border:5px solid var(--massa);transform:translateY(64%) rotate(var(--g));opacity:0;transition:transform .7s var(--sai),opacity .25s;box-shadow:0 10px 24px rgba(60,28,16,.3)}
+.carta img{width:100%;height:100%;object-fit:cover}
+.carta.sim{transform:translateY(0) rotate(var(--g));opacity:1}
+.papel{position:relative;padding:54px 28px 30px;color:var(--tinta);
+ background:linear-gradient(90deg,rgba(90,50,20,.2),transparent 9%,transparent 90%,rgba(90,50,20,.24)),linear-gradient(97deg,transparent 46%,rgba(255,235,205,.22) 50%,rgba(100,58,26,.1) 52%,transparent 60%),var(--papel);
+ clip-path:polygon(0 12px,4% 0,8% 12px,12% 0,16% 12px,20% 0,24% 12px,28% 0,32% 12px,36% 0,40% 12px,44% 0,48% 12px,52% 0,56% 12px,60% 0,64% 12px,68% 0,72% 12px,76% 0,80% 12px,84% 0,88% 12px,92% 0,96% 12px,100% 0,98.5% 100%,1.5% 100%)}
+.papel h3{font:600 16px/1.3 Figtree,system-ui,sans-serif;letter-spacing:0}
+.papel output{display:block;min-height:4.9em;margin:10px 0 22px;font:italic 700 25px/1.24 Vollkorn,Georgia,serif}
+.papel .btn{width:100%}
+.papel p{margin-top:16px;font-size:16px;line-height:1.4}
+@media(min-width:900px){.mesa{grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:7vw;align-items:start;margin-top:56px}
+ .item{grid-template-columns:128px 1fr 40px;gap:28px}.item .ft{width:128px;height:112px}.item small{font-size:18px}.saco{position:sticky;top:40px}}
+
+/* forno */
+.forno{position:relative;color:var(--massa);background:var(--noite)}
+.dolly{overflow:hidden}.dolly img{width:100%;height:100%;object-fit:cover;transform:scale(var(--z,1));will-change:transform}
+.forno .dolly{aspect-ratio:4/4.6}.forno .dolly img{object-position:53% 50%}
+.forno .diz{padding:34px var(--m) 84px}
+.forno h2{font-size:clamp(45px,7.4vw,108px);max-width:9ch}
+.forno p{margin-top:16px;font-size:20px;max-width:28ch}
+.forno .btn{margin-top:26px}
+@media(min-width:900px){.forno h2{font-size:clamp(56px,5.9vw,96px)}.forno .dolly{aspect-ratio:auto;height:100vh;min-height:640px}.forno .dolly img{width:124%;max-width:none;object-position:0 62%}
+ .forno::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 56% 100% at 0 70%,rgba(30,21,36,.88),rgba(30,21,36,.55) 50%,transparent 100%)}
+ .forno .diz{position:absolute;z-index:1;left:0;bottom:0;padding:0 var(--m) 9vh}.forno p{font-size:22px}}
+
+/* casa */
+.casa{padding:clamp(84px,11vw,160px) 0 clamp(84px,11vw,150px)}
+.casa h2{font:italic 700 clamp(74px,20.5vw,330px)/.8 Vollkorn,Georgia,serif;letter-spacing:-.045em;text-align:center;margin-left:-.03em;padding-bottom:.1em}
+.casa .g1{margin:-.2em var(--m) 0;border-radius:18px;aspect-ratio:3/2;position:relative}
+.casa .fala{padding:26px var(--m) 0;font-size:21px;line-height:1.42;max-width:calc(34ch + var(--m)*2)}
+.dupla{display:grid;gap:18px;padding:52px var(--m) 0}
+.dupla .dolly{border-radius:18px}.dupla figcaption{margin-top:12px;font-size:17px;color:var(--tinta2)}
+.dupla .a .dolly{aspect-ratio:3/2}.dupla .b .dolly{aspect-ratio:5/4}
+.dupla .b{width:76%;justify-self:end;margin-top:16px}
+.casa .r1{left:-60px;top:57%;width:clamp(150px,22vw,330px)}
+@media(min-width:900px){.casa .g1{aspect-ratio:2/1;margin:-2.4vw 9vw 0}.casa .fala{padding-left:9vw;font-size:26px}.dupla{grid-template-columns:1.55fr 1fr;gap:5vw;padding:80px 9vw 0;align-items:end}.dupla .b{width:auto;margin:0}.casa .r1{left:auto;right:-50px;top:54%}}
+
+/* onde */
+.onde{background:var(--noite);color:var(--massa)}
+.onde .dolly{aspect-ratio:7/5}
+.onde .info{padding:48px var(--m) 0}
+.onde h2{font-size:clamp(45px,6.4vw,92px)}
+.onde address{font-style:normal;font-size:21px;line-height:1.42;margin-top:20px}
+.onde .mapa{display:inline-flex;min-height:44px;align-items:center;margin-top:8px;font-weight:600;text-underline-offset:5px;text-decoration-color:var(--parede);text-decoration-thickness:2px}
+.nota{display:flex;align-items:baseline;gap:16px;margin-top:34px}
+.nota b{font:800 76px/.9 Vollkorn,Georgia,serif;color:var(--parede);letter-spacing:-.03em;font-variant-numeric:lining-nums}
+.nota span{font-size:18px;line-height:1.35;color:var(--massa2);max-width:20ch}
+.duvidas{padding:56px var(--m) 0;display:grid;gap:26px}
+.duvidas dt{font:800 27px/1.1 Vollkorn,Georgia,serif}.duvidas dd{margin:8px 0 0;color:var(--massa2);max-width:38ch}
+@media(min-width:900px){.onde .g{display:grid;grid-template-columns:1.2fr 1fr;align-items:center}.onde .dolly{aspect-ratio:auto;height:min(86vh,760px)}.onde .info{padding:40px var(--m) 40px 6vw}.duvidas{grid-template-columns:repeat(3,1fr);gap:5vw;padding-top:90px}}
+
+/* fim */
+.fim{position:relative;padding:clamp(96px,12vw,170px) var(--m) 44px;background:var(--noite);color:var(--massa);overflow:hidden;overflow:clip;isolation:isolate;text-align:left}
+.fim h2{font-size:clamp(52px,10.4vw,160px);max-width:8.5ch}
+.fim .btn{margin-top:34px;min-height:64px;font-size:20px;padding:16px 34px}
+.fim .ramo{stroke:var(--parede);opacity:.55;right:-20px;bottom:90px;width:clamp(180px,30vw,460px)}
+footer{display:flex;flex-wrap:wrap;gap:8px 34px;align-items:baseline;margin-top:110px;font-size:16px;color:var(--massa2)}
+footer strong{font:italic 700 24px/1 Vollkorn,Georgia,serif;color:var(--massa)}
+
+/* botão que acompanha: só depois do hero e longe de outro botão */
+.fixo{position:fixed;z-index:20;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));box-shadow:0 10px 30px rgba(30,21,36,.4);opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .35s var(--sai),transform .35s var(--sai),visibility 0s .35s,background .3s}
+.fixo.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+
+/* entradas discretas */
+.js .sobe{opacity:0;transform:translateY(26px);transition:opacity .8s var(--sai),transform .9s var(--sai)}
+.js .sobe.in{opacity:1;transform:none}
+.off .luz,body.paused *,body.paused *::before{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .sobe{opacity:1;transform:none}.dolly img{transform:none}.ramo{--d:1.4!important}}
+</style>
+</head>
+<body>
+<a class="pular" href="#main">Pular para o conteúdo</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="r1" viewBox="0 0 300 520" overflow="visible"><path style="--s:0" pathLength="1" d="M150 510 L154 492 L159 473 L163 455 L166 437 L170 418 L173 400 L176 382 L179 363 L181 345 L183 327 L184 308 L186 290 L187 272 L187 253 L187 235 L187 217 L186 198 L185 180 L184 162 L182 143 L181 125 L179 107 L176 88 L174 70"/><path style="--s:0.21" pathLength="1" d="M169 422Q180 352 114 329Q103 399 169 422L129 355"/><path style="--s:0.25" pathLength="1" d="M169 422Q256 424 273 340Q187 337 169 422L244 363"/><path style="--s:0.31" pathLength="1" d="M179 363Q178 282 98 269Q99 350 179 363L120 296"/><path style="--s:0.35" pathLength="1" d="M179 363Q252 370 271 299Q198 292 179 363L245 317"/><path style="--s:0.41" pathLength="1" d="M185 305Q190 237 124 221Q119 288 185 305L141 244"/><path style="--s:0.45" pathLength="1" d="M185 305Q245 297 249 237Q188 244 185 305L231 256"/><path style="--s:0.51" pathLength="1" d="M187 246Q192 190 137 175Q132 231 187 246L151 195"/><path style="--s:0.55" pathLength="1" d="M187 246Q254 228 248 159Q181 177 187 246L231 183"/><path style="--s:0.61" pathLength="1" d="M186 187Q177 124 113 122Q122 185 186 187L133 140"/><path style="--s:0.65" pathLength="1" d="M186 187Q243 179 244 121Q187 129 186 187L228 139"/><path style="--s:0.71" pathLength="1" d="M181 129Q170 78 117 80Q129 131 181 129L135 94"/><path style="--s:0.75" pathLength="1" d="M181 129Q227 121 228 74Q182 82 181 129L215 89"/><path style="--s:0.81" pathLength="1" d="M174 70Q207 36 179 -3Q146 31 174 70L178 18"/></symbol><symbol id="r2" viewBox="0 0 300 520" overflow="visible"><path style="--s:0" pathLength="1" d="M150 510 L147 492 L144 473 L141 455 L138 437 L135 418 L133 400 L131 382 L129 363 L127 345 L126 327 L125 308 L124 290 L123 272 L123 253 L123 235 L123 217 L123 198 L124 180 L125 162 L126 143 L127 125 L129 107 L130 88 L132 70"/><path style="--s:0.15" pathLength="1" d="M141 457Q123 415 78 405Q96 447 141 457L96 419"/><path style="--s:0.19" pathLength="1" d="M141 457Q190 429 195 373Q146 401 141 457L180 396"/><path style="--s:0.22" pathLength="1" d="M135 418Q110 371 56 364Q81 412 135 418L78 379"/><path style="--s:0.26" pathLength="1" d="M135 418Q181 400 192 352Q146 370 135 418L176 371"/><path style="--s:0.28" pathLength="1" d="M131 380Q116 335 71 322Q86 366 131 380L88 338"/><path style="--s:0.32" pathLength="1" d="M131 380Q167 359 171 318Q135 338 131 380L160 335"/><path style="--s:0.35" pathLength="1" d="M127 341Q119 302 82 286Q90 325 127 341L94 301"/><path style="--s:0.39" pathLength="1" d="M127 341Q169 315 171 266Q129 292 127 341L159 287"/><path style="--s:0.41" pathLength="1" d="M124 302Q108 258 63 245Q79 290 124 302L80 261"/><path style="--s:0.45" pathLength="1" d="M124 302Q164 287 175 246Q135 261 124 302L161 262"/><path style="--s:0.48" pathLength="1" d="M123 264Q109 226 70 216Q84 253 123 264L85 229"/><path style="--s:0.52" pathLength="1" d="M123 264Q158 253 169 219Q134 229 123 264L156 231"/><path style="--s:0.55" pathLength="1" d="M123 225Q118 191 87 175Q92 209 123 225L97 189"/><path style="--s:0.59" pathLength="1" d="M123 225Q161 207 168 165Q130 183 123 225L155 182"/><path style="--s:0.61" pathLength="1" d="M124 186Q119 146 83 127Q88 167 124 186L95 144"/><path style="--s:0.65" pathLength="1" d="M124 186Q157 172 165 137Q131 151 124 186L153 150"/><path style="--s:0.68" pathLength="1" d="M126 147Q117 115 85 104Q94 136 126 147L96 116"/><path style="--s:0.72" pathLength="1" d="M126 147Q156 141 168 113Q138 119 126 147L156 123"/><path style="--s:0.74" pathLength="1" d="M129 109Q123 81 97 69Q102 97 129 109L106 80"/><path style="--s:0.78" pathLength="1" d="M129 109Q163 100 176 68Q142 76 129 109L163 79"/><path style="--s:0.81" pathLength="1" d="M132 70Q149 42 136 12Q119 40 132 70L135 28"/></symbol>
+<symbol id="zap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path style="stroke-dasharray:none" d="M3.5 20.5 5 16.2A8.6 8.6 0 1 1 8.2 19.300Z"/><path style="stroke-dasharray:none" d="M8.8 8.600c-.4 3 3.300 6.700 6.400 6.400l.8-1.700-2.100-1.100-1 .9c-.9-.4-1.700-1.200-2.100-2.100l.9-1-1.100-2.100Z"/></g></symbol></defs></svg>
+
+<header class="topo"><a class="marca" href="#topo">Amitié Boulangerie</a><a class="zap" href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20queria%20fazer%20um%20pedido." target="_blank" rel="noopener">WhatsApp</a></header>
+<main id="main" tabindex="-1">
+<section class="hero" id="topo" aria-label="Pães, café da manhã e doces">
+ <div class="palco">
+  <picture class="poster" aria-hidden="true"><source media="(max-aspect-ratio: 4/5)" srcset="img/poster-cel.jpg"><img src="img/poster.jpg" alt="" width="1600" height="900"></picture>
+  <video class="filme" preload="none" muted playsinline aria-hidden="true" tabindex="-1"></video>
+  <canvas class="filme" aria-hidden="true"></canvas>
+  <div class="band b1" data-a="0" data-b=".285">
+   <picture class="still"><source media="(max-aspect-ratio: 4/5)" srcset="img/pao-cel.jpg"><img loading="lazy" src="img/pao.jpg" alt="Cesta de pães e baguetes sobre a mesa" width="1600" height="900"></picture>
+   <div class="txt"><h1>Amitié quer dizer amizade.</h1><p>Aqui ela começa pelo pão: baguetes e pães de casca crocante.</p></div></div>
+  <div class="band b2" data-a=".385" data-b=".612">
+   <picture class="still"><source media="(max-aspect-ratio: 4/5)" srcset="img/cafe-cel.jpg"><img loading="lazy" src="img/cafe.jpg" alt="Prato com pão tostado e ovos mexidos, com um cappuccino" width="1600" height="900"></picture>
+   <div class="txt"><h2>Puxa uma cadeira.</h2><p>Tem pão tostado, ovos mexidos e cappuccino no café da manhã.</p></div></div>
+  <div class="band b3" data-a=".72" data-b="1">
+   <picture class="still"><source media="(max-aspect-ratio: 4/5)" srcset="img/doce-cel.jpg"><img loading="lazy" src="img/doce.jpg" alt="Três tortinhas de frutas vermelhas em um prato alto" width="1600" height="900"></picture>
+   <div class="txt"><h2>Guarda um lugar pro doce.</h2><p>Tortinhas de frutas vermelhas, mousses e bolos na vitrine.</p><a class="btn" href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20queria%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg>Pedir no WhatsApp</a></div></div>
+  <svg class="cue" viewBox="0 0 22 14" aria-hidden="true"><path d="M2 3l9 8 9-8" fill="none" stroke="#fbeadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ </div>
+</section>
+
+<section class="parede pedido" id="pedido">
+ <div class="luz" aria-hidden="true"></div><svg class="ramo" viewBox="0 0 300 520" aria-hidden="true"><use href="#r1"/></svg>
+ <header class="sobe"><h2>O que vai na sua mesa?</h2><p>Toque no que você quer. A mensagem se escreve sozinha.</p></header>
+ <div class="mesa">
+  <fieldset class="itens"><legend class="so-leitor">Escolha o que quer pedir</legend>
+   <label class="item"><input type="checkbox" value="pães"><span class="ft"><img src="img/pao-mini.jpg" alt="" width="360" height="360" loading="lazy"></span><span><b>Pães</b><small>Baguetes e pães de casca crocante</small></span><span class="tic" aria-hidden="true"><svg class="mais" viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg><svg class="ok" viewBox="0 0 20 20"><path d="M4 10.500l4 4 8-9"/></svg></span></label>
+   <label class="item"><input type="checkbox" value="café da manhã"><span class="ft"><img src="img/cafe-mini.jpg" alt="" width="360" height="360" loading="lazy"></span><span><b>Café da manhã</b><small>Pão tostado, ovos mexidos e cappuccino</small></span><span class="tic" aria-hidden="true"><svg class="mais" viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg><svg class="ok" viewBox="0 0 20 20"><path d="M4 10.500l4 4 8-9"/></svg></span></label>
+   <label class="item"><input type="checkbox" value="doces"><span class="ft"><img src="img/doce-mini.jpg" alt="" width="360" height="360" loading="lazy"></span><span><b>Doces</b><small>Tortinhas, mousses e bolos</small></span><span class="tic" aria-hidden="true"><svg class="mais" viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg><svg class="ok" viewBox="0 0 20 20"><path d="M4 10.500l4 4 8-9"/></svg></span></label>
+   <label class="item"><input type="checkbox" value="pizza de forno"><span class="ft"><img src="img/pizza-mini.jpg" alt="" width="360" height="360" loading="lazy"></span><span><b>Pizza de forno</b><small>Massa fina e borda estufada</small></span><span class="tic" aria-hidden="true"><svg class="mais" viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg><svg class="ok" viewBox="0 0 20 20"><path d="M4 10.500l4 4 8-9"/></svg></span></label>
+  </fieldset>
+  <div class="saco" id="saco">
+   <div class="cartas" aria-hidden="true"><div class="carta" style="left:0;--g:-9deg"><img src="img/pao-mini.jpg" alt="" width="360" height="360" loading="lazy"></div><div class="carta" style="left:23%;--g:4deg"><img src="img/cafe-mini.jpg" alt="" width="360" height="360" loading="lazy"></div><div class="carta" style="left:45%;--g:-3deg"><img src="img/doce-mini.jpg" alt="" width="360" height="360" loading="lazy"></div><div class="carta" style="left:66%;--g:8deg"><img src="img/pizza-mini.jpg" alt="" width="360" height="360" loading="lazy"></div></div>
+   <div class="papel"><h3>Sua mensagem</h3><output id="msg" aria-live="polite">Oi! Vi o site da Amitié e queria fazer um pedido.</output>
+    <a class="btn" id="mandar" href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20queria%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg>Mandar no WhatsApp</a>
+    <p>Valores e o que tem no dia a gente passa na conversa.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="forno">
+ <div class="dolly" data-de="1.16"><img src="img/forno.jpg" alt="Pizza saindo do forno da Amitié em cima da pá" width="1400" height="940" loading="lazy"></div>
+ <div class="diz"><div class="sobe"><h2>A pizza sai do forno na pá.</h2><p>Massa fina, borda estufada, direto do forno.</p><a class="btn" href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20queria%20pedir%20uma%20pizza%20de%20forno.%20Quais%20t%C3%AAm%20hoje%3F" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg>Pedir uma pizza</a></div></div>
+</section>
+
+<section class="parede casa">
+ <div class="luz" aria-hidden="true"></div><svg class="ramo r1" viewBox="0 0 300 520" aria-hidden="true"><use href="#r2"/></svg>
+ <h2 class="sobe" lang="fr">Bienvenue</h2>
+ <div class="dolly g1" data-de="1.14"><img src="img/lousa.jpg" alt="Balcão da Amitié com a vitrine de doces e a lousa escrita Bienvenue na parede pêssego" width="1400" height="934" loading="lazy"></div>
+ <p class="fala sobe">Está escrito na lousa do salão. É bem-vindo em francês, e vale para quem vem buscar e para quem vem sentar.</p>
+ <div class="dupla"><figure class="a"><div class="dolly" data-de="1.12"><img src="img/salao.jpg" alt="Salão com a mesa de pães na frente e mesas de madeira ao fundo" width="1400" height="934" loading="lazy"></div><figcaption>Os pães na frente, as mesas logo atrás</figcaption></figure>
+ <figure class="b"><div class="dolly" data-de="1.12"><img src="img/vitrine.jpg" alt="Vitrine com tortinhas, mousses e bolos" width="1400" height="1120" loading="lazy"></div><figcaption>A vitrine de doces</figcaption></figure></div>
+</section>
+
+<section class="onde" id="onde">
+ <div class="g"><div class="dolly" data-de="1.12"><img src="img/fachada.jpg" alt="Fachada da Amitié Boulangerie em um dia de céu azul" width="1400" height="934" loading="lazy"></div>
+ <div class="info"><div class="sobe"><h2>Fica no Nardini.</h2><address>Rua São Salvador, 965<br>Parque Residencial Nardini<br>Americana, SP</address><a class="mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Amiti%C3%A9+Boulangerie+Americana+SP" target="_blank" rel="noopener">Abrir no mapa</a>
+ <div class="nota"><b>4,4</b><span>no Google, em mais de mil avaliações</span></div></div></div></div>
+ <dl class="duvidas"><div><dt>Quanto custa?</dt><dd>Valores a gente passa na conversa. Diga o que você quer e pergunte.</dd></div><div><dt>O que tem hoje?</dt><dd>Muda com o dia. Chame no WhatsApp que a gente conta.</dd></div><div><dt>Dá para comer aí?</dt><dd>Dá. Tem mesas no salão para sentar com calma.</dd></div></dl>
+</section>
+
+<section class="fim">
+ <svg class="ramo" viewBox="0 0 300 520" aria-hidden="true"><use href="#r1"/></svg>
+ <h2 class="sobe">Chama a gente.</h2>
+ <a class="btn" href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20queria%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg>(19) 99369-2000</a>
+ <footer><strong>Amitié Boulangerie</strong><span>Padaria e confeitaria em Americana, SP</span></footer>
+</section>
+</main>
+<a class="btn fixo" id="fixo" href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20queria%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg>Pedir</a>
+
+<script>
+(()=>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],raiz=document.documentElement;
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),suave=(p,a,b)=>{const t=clamp((p-a)/(b-a));return t*t*(3-2*t)};
+const hero=$('.hero'),palco=$('.palco'),video=$('video.filme'),tela=$('canvas.filme'),cue=$('.cue'),N=96;
+
+/* títulos em palavras; a frase inteira fica para o leitor de tela */
+$$('.txt h1,.txt h2').forEach(h=>{const t=h.textContent.trim(),p=t.split(' ');h.setAttribute('aria-label',t);
+  h.innerHTML=p.map((w,i)=>`<span class="w" aria-hidden="true" style="--th:${(i/p.length*.5).toFixed(2)}">${w}</span>`).join(' ')});
+const bands=$$('.band').map(el=>({el,a:+el.dataset.a,b:+el.dataset.b,op:-1,k:-1}));
+
+/* ---- filme ---- */
+let modo='',alvo=0,mostra=0,raf=null,antes=0,carga=0,visivel=true;
+const prog=()=>clamp(scrollY/Math.max(1,hero.offsetHeight-palco.offsetHeight));
+// celular: quadros em canvas. Primeiro um a cada 8, depois o resto: dá para rolar desde cedo.
+const qs=new Array(N),ctx=tela.getContext('2d',{alpha:false});let fila=null,ult='';
+function medir(){const d=Math.min(devicePixelRatio||1,2),w=Math.round(palco.clientWidth*d),h=Math.round(palco.clientHeight*d);if(tela.width!==w||tela.height!==h){tela.width=w;tela.height=h;ult=''}}
+function pega(i){for(let d=0;d<N;d++){if(qs[i-d])return i-d;if(qs[i+d])return i+d}return -1}
+function pinta(im,al){const s=Math.max(tela.width/im.naturalWidth,tela.height/im.naturalHeight),w=im.naturalWidth*s,h=im.naturalHeight*s;ctx.globalAlpha=al;ctx.drawImage(im,(tela.width-w)/2,(tela.height-h)*.12,w,h)}
+function quadro(p){const x=p*(N-1),i=Math.floor(x),f=x-i,a=pega(i);if(a<0)return;const b=a===i&&qs[i+1]&&f>.04?i+1:-1,ch=a+':'+(b<0?0:f.toFixed(2));if(ch===ult)return;ult=ch;pinta(qs[a],1);if(b>0)pinta(qs[b],f)}
+function carregaQuadros(){if(fila)return;fila=[];for(const s of[8,4,2,1])for(let i=0;i<N;i+=s)if(!fila.includes(i))fila.push(i);fila.splice(1,0,N-1);
+  let n=0;const vai=()=>{const i=fila[n++];if(i===undefined)return;const im=new Image();im.decoding='async';im.onload=()=>{qs[i]=im;if(modo==='quadros'){if(Math.abs(i-mostra*(N-1))<9||!tela.classList.contains('pronto'))quadro(mostra);if(qs[0])tela.classList.add('pronto')}vai()};im.onerror=vai;im.src='img/q/'+String(i).padStart(2,'0')+'.jpg'};for(let j=0;j<6;j++)vai()}
+// telas largas: o mp4 inteiro na memória (funciona em hospedagem sem Range), um seek por vez
+let ocupado=false,pend=null,pediu=false;
+function seek(t){if(!video.duration)return;if(ocupado){pend=t;return}if(Math.abs(video.currentTime-t)<.004)return;ocupado=true;video.currentTime=t}
+video.addEventListener('seeked',()=>{ocupado=false;if(pend!==null){const t=pend;pend=null;seek(t)}});
+const falhou=()=>{raiz.classList.add('semfilme');ocupado=false;pend=null;video.classList.remove('pronto')};video.addEventListener('error',falhou);
+async function carregaVideo(){if(pediu)return;pediu=true;try{const c=new AbortController(),g=setTimeout(()=>c.abort(),45000),r=await fetch('img/hero-scrub.mp4',{priority:'low',signal:c.signal});if(!r.ok)throw 0;const b=await r.blob();clearTimeout(g);
+  video.src=URL.createObjectURL(b);video.load();video.addEventListener('canplay',()=>{const t=video.play();if(t)t.then(()=>video.pause(),()=>{});seek(mostra*(video.duration-.03));video.classList.add('pronto')},{once:true})}catch(e){falhou()}}
+
+function legendas(p){for(const b of bands){const f=Math.min(.02,(b.b-b.a)/3),op=(b.a===0?1:suave(p,b.a,b.a+f))*(b.b===1?1:1-suave(p,b.b-f,b.b));
+  let k=clamp((p-b.a)/.05);if(b.a===0)k=Math.max(k,carga);
+  if(Math.abs(op-b.op)>.004||op!==b.op&&(op===0||op===1)){b.op=op;b.el.style.opacity=op.toFixed(3);b.el.style.visibility=op>.01?'visible':'hidden'}
+  if(Math.abs(k-b.k)>.008||k!==b.k&&(k===0||k===1)){b.k=k;b.el.style.setProperty('--k',k.toFixed(3))}}
+  const c=p>.02?'0':'1';if(cue.style.opacity!==c)cue.style.opacity=c}
+function desenha(){legendas(mostra);if(modo==='quadros')quadro(mostra);else if(modo==='video')seek(mostra*(video.duration-.03))}
+function passo(t){const dt=Math.min(100,t-(antes||t-16));antes=t;mostra+=(alvo-mostra)*(1-Math.pow(1-.17,dt/16.667));if(carga<1)carga=Math.min(1,carga+dt/1300);
+  const fim=Math.abs(alvo-mostra)<.0004;if(fim)mostra=alvo;desenha();if(fim&&carga>=1){raf=null;antes=0}else raf=requestAnimationFrame(passo)}
+function rola(){if(!modo)return;alvo=prog();if(raf===null&&(visivel||mostra!==alvo))raf=requestAnimationFrame(passo)}
+new IntersectionObserver(e=>{visivel=e[0].isIntersecting}).observe(hero);
+function arma(){const m=modoHero();if(m===modo&&m)return medir(),ult='',desenha();modo=m;raiz.classList.toggle('scrub',!!m);raiz.classList.toggle('quadros',m==='quadros');raiz.classList.toggle('video',m==='video');
+  if(!m){if(raf!==null)cancelAnimationFrame(raf);raf=null;bands.forEach(b=>{b.el.removeAttribute('style');b.op=b.k=-1});return}
+  bands.forEach(b=>b.op=b.k=-1);alvo=mostra=prog();if(m==='quadros'){medir();carregaQuadros()}else carregaVideo();desenha();rola()}
+let larg=innerWidth;addEventListener('resize',()=>{if(innerWidth!==larg||modo!=='quadros'){larg=innerWidth;arma()}});
+['(prefers-reduced-motion: reduce)','(orientation: landscape) and (max-height: 560px)','(max-aspect-ratio: 4/5)'].forEach(q=>{const m=matchMedia(q);(window._mq=window._mq||[]).push(m);m.addEventListener('change',arma)});
+arma();
+
+/* ---- resto da página: ramos, câmera nas fotos, entradas ---- */
+const calmo=matchMedia('(prefers-reduced-motion: reduce)'),moveis=[...$$('.ramo').map(el=>({el,t:'d'})),...$$('.dolly').map(el=>({el,t:'z',de:+el.dataset.de}))].map(o=>({...o,on:false,v:-1}));
+const io=new IntersectionObserver(es=>{es.forEach(e=>{const o=moveis.find(m=>m.el===e.target);o.on=e.isIntersecting});pagina()},{rootMargin:'15% 0px'});moveis.forEach(o=>io.observe(o.el));
+let pede=false;
+function pagina(){pede=false;if(calmo.matches)return;for(const o of moveis){if(!o.on)continue;const r=o.el.getBoundingClientRect(),q=clamp((innerHeight-r.top)/(innerHeight+r.height));
+  const v=o.t==='d'?clamp((innerHeight*.92-r.top)/(innerHeight*.75),0,1)*1.35:o.de-(o.de-1)*q;if(Math.abs(v-o.v)<.0015)continue;o.v=v;o.el.style.setProperty(o.t==='d'?'--d':'--z',v.toFixed(4))}}
+addEventListener('scroll',()=>{rola();if(!pede){pede=true;requestAnimationFrame(pagina)}},{passive:true});pagina();
+const ent=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ent.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});$$('.sobe').forEach(e=>ent.observe(e));
+const luz=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting)));$$('.parede').forEach(e=>luz.observe(e));
+document.addEventListener('visibilitychange',()=>document.body.classList.toggle('paused',document.hidden));
+
+/* botão que acompanha: some quando há outro botão de pedido na tela */
+const fixo=$('#fixo'),perto=new Set(),vf=()=>fixo.classList.toggle('on',perto.size===0);
+const fo=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?perto.add(e.target):perto.delete(e.target));vf()},{rootMargin:'0px 0px 40px 0px'});[hero,$('#saco'),$('.forno .diz'),$('.onde .info'),$('.fim')].forEach(e=>{perto.add(e);fo.observe(e)});
+
+/* ---- o saco de pão escreve a mensagem ---- */
+const caixas=$$('.item input'),cartas=$$('.carta'),msg=$('#msg'),mandar=$('#mandar');
+function escreve(){const s=caixas.filter(c=>c.checked).map(c=>c.value);cartas.forEach((c,i)=>c.classList.toggle('sim',caixas[i].checked));
+  const l=s.length>1?s.slice(0,-1).join(', ')+' e '+s.at(-1):s[0],t=s.length?`Oi! Vi o site da Amitié e queria pedir ${l}. O que tem hoje?`:'Oi! Vi o site da Amitié e queria fazer um pedido.';
+  if(msg.textContent!==t){msg.textContent=t;mandar.href='https://wa.me/5519993692000?text='+encodeURIComponent(t)}}
+caixas.forEach(c=>c.addEventListener('change',escreve));escreve();
+})();
+</script>
+</body>
+</html>
